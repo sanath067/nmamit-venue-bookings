@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17324d">
+  <title>NMAMIT venue bookings</title>
+  <meta name="description" content="See which venues are free at NMAMIT and request a booking.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📅</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="demo" class="demo" hidden>Demo mode: bookings are only saved in this browser.</div>
+  <header class="header">
+    <div>
+      <p class="header-small">NMAMIT, Nitte</p>
+      <h1>Venue bookings</h1>
+    </div>
+    <button id="account" class="account" type="button" hidden></button>
+  </header>
+  <main id="main" aria-live="polite"></main>
+  <button id="book" class="book" type="button" hidden>＋ Book a venue</button>
+  <nav id="bar" class="bar" aria-label="Main" hidden></nav>
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <noscript>Please turn on JavaScript to use this website.</noscript>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
