@@ -59,6 +59,7 @@ test('the backend works with the sheet', () => {
 
   assert.strictEqual(google.call('signIn', { credential: 'a@nmamit.in|other-website' }).ok, false);
   assert.strictEqual(google.call('signIn', { credential: 'bad' }).ok, false);
+  assert.match(google.call('signIn', { credential: 'a@nitte.in|client' }).error, /college account/);
   const user = google.call('signIn', { credential: 'a@nmamit.in|client' }).data.token;
   const admin = google.call('adminSignIn', { username: 'admin', password: 'pass' }).data.token;
   const { venues, today } = google.call('load', {}, user).data;

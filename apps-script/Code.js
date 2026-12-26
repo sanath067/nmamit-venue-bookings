@@ -11,7 +11,7 @@ const TABLES = {
 };
 const DEFAULT_VENUES = ['Sambhram', 'Shambhavi', 'Sadananda', 'Amphitheatre', 'Phalguni', 'Abhyuday Hall',
   'Conference Room', 'Vista Lab'];
-const DEFAULT_DOMAINS = 'nmamit.in,nitte.in';
+const DEFAULT_DOMAINS = 'nmamit.in';
 
 const OPENS = '07:00';
 const CLOSES = '22:00';

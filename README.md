@@ -32,7 +32,7 @@ While `API_URL` in `config.js` is empty, the website runs in **demo mode**: it n
    | `ADMIN1_PASSWORD` | a long password |
    | `ADMIN2_USERNAME`, `ADMIN2_PASSWORD` | second admin (optional) |
    | `GOOGLE_CLIENT_ID` | from step 2 below |
-   | `ALLOWED_DOMAINS` | optional, for example `nmamit.in,nitte.in` |
+   | `ALLOWED_DOMAINS` | optional, the email domains that can sign in, separated by commas (default: `nmamit.in`) |
 
 4. In the editor, choose the function `setup` and click **Run**. Allow the access that it asks for. It creates the sheets `Venues` and `Bookings`.
 5. Click **Deploy > New deployment > Web app**. Execute as **Me**, access for **Anyone**. Copy the web app URL.
