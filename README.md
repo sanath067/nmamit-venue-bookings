@@ -1,5 +1,7 @@
 # NMAMIT Venue Bookings
 
+**Live website:** https://nmamit-venue-bookings.vercel.app (sign-in needs an `@nmamit.in` account)
+
 A website where college users see all venue bookings in one calendar and request a venue. An admin accepts or blocks each request. The data is stored in a Google Sheet.
 
 ## Features
